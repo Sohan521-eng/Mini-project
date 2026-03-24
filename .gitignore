@@ -1,3 +1,2 @@
-# Ignore ML model files
-rice_leaf_disease_model_final.keras
-wheat_b3_final.keras
+*.keras
+*.h5
